@@ -20,7 +20,7 @@ AirshipAgents is a living airship for people who build with AI. Each project fol
 1. Download `AirshipAgents.zip` and extract it.
 2. Move the `AirshipAgents` folder somewhere permanent.
 3. Double-click `start.bat`. On macOS or Linux, run `npm ci --omit=dev` and then `npm start` in that folder and open http://127.0.0.1:47615.
-4. Make an account on the [harbor welcome page](https://airshipagents.celtictrinitystudios.com/), verify the email, then sign in from **Friends** in the IDE with that same account.
+4. Make an account on the [harbor welcome page](https://airshipagents.celtictrinitystudios.com/), verify the email, make an avatar, then sign in from **Friends** in the IDE with that same account.
 5. Sign in from **Settings**, then click **+ Add character**.
 
 `SETUP.md` inside the download has the full steps, including instructions you can hand to an AI agent. Later versions arrive through the **Update** button in the app.
